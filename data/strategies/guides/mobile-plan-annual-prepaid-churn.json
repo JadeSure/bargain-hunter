@@ -1,0 +1,52 @@
+{
+  "id": "mobile-plan-annual-prepaid-churn",
+  "goal": "Minimise annual mobile phone expenses by churning between 365-day prepaid providers",
+  "category": "Subscriptions & software",
+  "region": "AU",
+  "summary": "Avoid standard monthly phone bills by purchasing discounted 365-day prepaid SIM plans (Boost, Coles Mobile, amaysim, OnePass) combined with cashback portals.",
+  "techniques": [
+    "bill_switching",
+    "cashback",
+    "signup_bonus"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Time purchases with sale events",
+      "detail": "Wait for annual sales or high-cashback portal promotions (e.g., Black Friday or EOFY) on 365-day prepaid SIM packs.",
+      "est_saving": "20–40% off upfront plan cost",
+      "technique": "sale_timing"
+    },
+    {
+      "order": 2,
+      "action": "Stack with cashback portals",
+      "detail": "Purchase via TopCashback or ShopBack when mobile provider cashback rates peak (e.g., $67 to $100 back on prepaid plans).",
+      "est_saving": "Massive cash kickback on top of discounted plan",
+      "technique": "cashback"
+    },
+    {
+      "order": 3,
+      "action": "Port numbers between providers annually",
+      "detail": "When your 12-month plan expires, port your number temporarily to a cheap secondary provider (like an Aldi Mobile $2 SIM) and port right back to take advantage of new customer deals.",
+      "est_saving": "Perpetual new-customer discount pricing",
+      "technique": "bill_switching"
+    }
+  ],
+  "total_est_saving": "Effective mobile cost slashed to $10–$15 per month for large data packages",
+  "difficulty": "Medium",
+  "risks": [
+    "Ensure network coverage suits your location (e.g., Full Telstra network vs Optus/Vodafone MVNOs)"
+  ],
+  "prerequisites": [
+    "Unlocked mobile phone",
+    "Willingness to port numbers annually"
+  ],
+  "sources": [
+    "https://www.ozbargain.com.au/node/979981",
+    "https://www.ozbargain.com.au/node/981101",
+    "https://www.ozbargain.com.au/node/983268"
+  ],
+  "valid_until": null,
+  "confidence": 0.9,
+  "generated_at": "2026-12-16T22:50:40.598997Z"
+}

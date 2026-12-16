@@ -1,0 +1,43 @@
+{
+  "id": "utility-provider-cashback-switch-churn",
+  "goal": "Earn eGift card bonuses by switching energy providers via cashback platforms",
+  "category": "Subscriptions & software",
+  "region": "AU",
+  "summary": "Switch your residential electricity or gas providers through platforms like TopCashback or Econnex to earn substantial eGift card bonuses after staying active for 30–45 days.",
+  "techniques": [
+    "bill_switching",
+    "cashback",
+    "signup_bonus"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Compare and switch via cashback portals",
+      "detail": "Click through platforms like TopCashback or Econnex to compare energy plans and initiate a switch for electricity and/or gas.",
+      "est_saving": "$150 to $225 per utility switch",
+      "technique": "cashback"
+    },
+    {
+      "order": 2,
+      "action": "Maintain active service period",
+      "detail": "Stay connected with the new provider for the required validation window (typically 30 to 45 days, or until the first billing cycle passes) to satisfy terms.",
+      "est_saving": "Secures eligibility for promised eGift card rewards",
+      "technique": "bill_switching"
+    }
+  ],
+  "total_est_saving": "$150–$375 combined electricity and gas switching bonuses",
+  "difficulty": "Medium",
+  "risks": [
+    "Ensure base utility rates and daily supply charges on the new plan do not wipe out the cashback savings"
+  ],
+  "prerequisites": [
+    "Eligible residential address",
+    "Must be a new customer or meet provider contract eligibility terms"
+  ],
+  "sources": [
+    "https://www.ozbargain.com.au/node/982065"
+  ],
+  "valid_until": null,
+  "confidence": 0.85,
+  "generated_at": "2026-12-16T22:50:40.598997Z"
+}

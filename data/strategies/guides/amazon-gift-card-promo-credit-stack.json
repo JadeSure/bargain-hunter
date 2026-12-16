@@ -1,0 +1,43 @@
+{
+  "id": "amazon-gift-card-promo-credit-stack",
+  "goal": "Earn promotional credits by stacking Amazon gift card purchases",
+  "category": "Memberships & deals",
+  "region": "AU",
+  "summary": "Combine multiple promotional gift card tiers and merchant cashback offers on Amazon Australia to extract free promotional credit.",
+  "techniques": [
+    "discounted_giftcard",
+    "signup_bonus",
+    "stacking"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Identify active gift card promos",
+      "detail": "Look out for Amazon AU promotions offering promo credits for specific gift card spend thresholds (e.g., spend $250 get $10, spend $500 get $20).",
+      "est_saving": "$10–$30 in promo credits",
+      "technique": "signup_bonus"
+    },
+    {
+      "order": 2,
+      "action": "Stack multiple tier codes",
+      "detail": "Enter eligible promotional codes at checkout and purchase qualifying gift card denominations in a single or structured transaction.",
+      "est_saving": "Stackable promotional balances",
+      "technique": "coupon"
+    }
+  ],
+  "total_est_saving": "4–10% effective return in future Amazon credit",
+  "difficulty": "Medium",
+  "risks": [
+    "Promos are typically limited to the first X thousand orders and restricted to items shipped and sold by Amazon AU"
+  ],
+  "prerequisites": [
+    "Active Amazon AU account with Prime membership eligibility"
+  ],
+  "sources": [
+    "https://www.ozbargain.com.au/node/986334",
+    "https://www.ozbargain.com.au/node/979565"
+  ],
+  "valid_until": null,
+  "confidence": 0.85,
+  "generated_at": "2026-12-16T22:50:40.598997Z"
+}

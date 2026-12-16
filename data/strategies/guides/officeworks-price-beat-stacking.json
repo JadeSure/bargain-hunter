@@ -1,0 +1,49 @@
+{
+  "id": "officeworks-price-beat-stacking",
+  "goal": "Beat competitor prices by 5% at Officeworks and stack with discounted gift cards",
+  "category": "Memberships & deals",
+  "region": "AU",
+  "summary": "Leverage the Officeworks Price Beat Guarantee to beat any competitor or approved membership store price by 5%, then pay using discounted gift cards for a double discount.",
+  "techniques": [
+    "price_match",
+    "discounted_giftcard"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Find lower competitor pricing",
+      "detail": "Locate an identical, in-stock item at an approved competitor or warehouse membership store (like Costco).",
+      "est_saving": "Baseline competitor discount",
+      "technique": "price_match"
+    },
+    {
+      "order": 2,
+      "action": "Request Officeworks Price Beat",
+      "detail": "Submit a price beat request online, via chat, or in-store to have Officeworks match and beat the competitor price by 5%.",
+      "est_saving": "Additional 5% off competitor price",
+      "technique": "price_match"
+    },
+    {
+      "order": 3,
+      "action": "Pay with discounted gift cards",
+      "detail": "Complete your purchase at Officeworks using previously discounted gift cards (such as Ultimate Celebrate or supermarket-sourced cards).",
+      "est_saving": "Additional 5–10% off via gift card savings",
+      "technique": "discounted_giftcard"
+    }
+  ],
+  "total_est_saving": "10–20% total savings off standard retail prices",
+  "difficulty": "Medium",
+  "risks": [
+    "Excludes gift cards, cashback codes, stock liquidations, and bundling errors; policy enforcement can vary by staff member"
+  ],
+  "prerequisites": [
+    "In-stock proof from a qualifying competitor"
+  ],
+  "sources": [
+    "https://www.ozbargain.com.au/node/979848",
+    "https://www.ozbargain.com.au/node/982134"
+  ],
+  "valid_until": null,
+  "confidence": 0.9,
+  "generated_at": "2026-12-16T22:50:40.598997Z"
+}

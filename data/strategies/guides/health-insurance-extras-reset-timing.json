@@ -1,0 +1,49 @@
+{
+  "id": "health-insurance-extras-reset-timing",
+  "goal": "Maximise Australian private health insurance extras limits around the January reset",
+  "category": "Subscriptions & software",
+  "region": "AU",
+  "summary": "Time your optical and extras purchases around the January reset to double dip benefits, and check fine print for gym, sunscreen, and swim lessons rebates.",
+  "techniques": [
+    "sale_timing",
+    "membership"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Utilise end-of-year optical limits",
+      "detail": "Buy prescription glasses in December to use up the current year's limit.",
+      "est_saving": "1 full year of optical allowance",
+      "technique": "sale_timing"
+    },
+    {
+      "order": 2,
+      "action": "Utilise fresh January limits",
+      "detail": "Buy prescription sunglasses or another pair of glasses in January right after limits reset, capturing two years of optical limits in weeks.",
+      "est_saving": "1 additional full year of optical allowance",
+      "technique": "sale_timing"
+    },
+    {
+      "order": 3,
+      "action": "Claim health management and lifestyle rebates",
+      "detail": "Check fine print for GP-signed health management forms to claim sunscreen, hats, gym memberships, weight management programs, or children's swimming lessons.",
+      "est_saving": "Partial to full rebate on eligible health items",
+      "technique": "membership"
+    }
+  ],
+  "total_est_saving": "Double optical allowance plus hundreds in lifestyle/health claims",
+  "difficulty": "Easy",
+  "risks": [
+    "Must hold appropriate level of extras cover",
+    "GP sign-off required for certain health management claims"
+  ],
+  "prerequisites": [
+    "Private health insurance extras policy with January reset (e.g., Bupa, Medibank, HCF, nib)"
+  ],
+  "sources": [
+    "https://www.reddit.com/r/AusFinance/comments/1xfja8k/most_health_funds_reset_extras_limits_on_1/"
+  ],
+  "valid_until": null,
+  "confidence": 0.85,
+  "generated_at": "2026-12-16T22:50:40.598997Z"
+}

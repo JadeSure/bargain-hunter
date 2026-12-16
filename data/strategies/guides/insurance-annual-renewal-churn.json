@@ -1,0 +1,48 @@
+{
+  "id": "insurance-annual-renewal-churn",
+  "goal": "Avoid the annual insurance lazy tax by shopping around and switching providers",
+  "category": "Groceries & everyday",
+  "region": "AU",
+  "summary": "Never auto-renew home, car, or contents insurance without benchmarking quotes against competitors; use lower competitor quotes to negotiate or jump ship.",
+  "techniques": [
+    "bill_switching",
+    "sale_timing"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Review renewal notice",
+      "detail": "When your annual insurance renewal notice arrives with a price hike, do not blindly pay it.",
+      "est_saving": "Avoids 10-30% 'lazy tax' price inflation",
+      "technique": "sale_timing"
+    },
+    {
+      "order": 2,
+      "action": "Obtain competing quotes",
+      "detail": "Spend a few minutes gathering quotes from comparison sites and competing insurers for the exact same level of cover.",
+      "est_saving": "Up to 50% cheaper premiums found in open market",
+      "technique": "bill_switching"
+    },
+    {
+      "order": 3,
+      "action": "Challenge current insurer or switch",
+      "detail": "Send the cheaper quote to your existing insurer to request a price match. If they refuse or increase the price further, cancel and switch immediately.",
+      "est_saving": "Hundreds of dollars per policy per year",
+      "technique": "bill_switching"
+    }
+  ],
+  "total_est_saving": "$200–$1,000+ per year depending on policy type",
+  "difficulty": "Easy",
+  "risks": [
+    "Check policy inclusions, excess structures, and PDS details to ensure coverage is identical before switching"
+  ],
+  "prerequisites": [
+    "Existing annual insurance policy up for renewal"
+  ],
+  "sources": [
+    "https://www.reddit.com/r/AusFinance/comments/1xvnydq/reminder_that_the_lazy_tax_for_renewing_annual/"
+  ],
+  "valid_until": null,
+  "confidence": 0.95,
+  "generated_at": "2026-12-16T22:50:40.598997Z"
+}

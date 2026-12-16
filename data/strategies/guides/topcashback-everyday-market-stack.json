@@ -1,0 +1,50 @@
+{
+  "id": "topcashback-everyday-market-stack",
+  "goal": "Maximise savings on high-value items using high-percentage cashback portals",
+  "category": "Electronics",
+  "region": "AU",
+  "summary": "Combine high-percentage limited-time cashback promotions (e.g., 20–30% back) on Everyday Market from Woolworths to buy tech, appliances, and drones at record lows.",
+  "techniques": [
+    "cashback",
+    "sale_timing"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Track high-tier cashback offers",
+      "detail": "Monitor TopCashback or ShopBack for boosted Everyday Market promotional windows offering 20% to 30% cashback on eligible spends.",
+      "est_saving": "20–30% rebate",
+      "technique": "cashback"
+    },
+    {
+      "order": 2,
+      "action": "Select eligible high-value items",
+      "detail": "Choose items sold through Everyday Market (such as drones, coffee machines, or computer hardware) up to the platform spending cap.",
+      "est_saving": "Hundreds of dollars off retail pricing",
+      "technique": "sale_timing"
+    },
+    {
+      "order": 3,
+      "action": "Ensure strict tracking hygiene",
+      "detail": "Clear cookies, disable adblockers, and complete the purchase in a clean browser session without using unlisted coupon codes.",
+      "est_saving": "Prevents tracking failure and ensures payout",
+      "technique": "other"
+    }
+  ],
+  "total_est_saving": "Up to 30% off tech and appliances (capped per member)",
+  "difficulty": "Medium",
+  "risks": [
+    "Cashback payout can take several months to clear",
+    "Unauthorized promo codes will invalidate cashback eligibility"
+  ],
+  "prerequisites": [
+    "Active TopCashback or ShopBack account"
+  ],
+  "sources": [
+    "https://www.ozbargain.com.au/node/986469",
+    "https://www.ozbargain.com.au/node/982463"
+  ],
+  "valid_until": null,
+  "confidence": 0.85,
+  "generated_at": "2026-12-16T22:50:40.598997Z"
+}

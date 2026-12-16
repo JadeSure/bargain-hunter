@@ -1,0 +1,41 @@
+{
+  "id": "westpac-debit-card-cashback-churn",
+  "goal": "Maximise debit card transaction spend bonuses for free cash",
+  "category": "Banking & savings",
+  "region": "AU",
+  "summary": "Fulfill targeted bank debit card transaction counts (e.g., 30 x $3+ purchases) quickly and efficiently using micro-transactions like digital gift cards or bill splits.",
+  "techniques": [
+    "signup_bonus",
+    "receipt_scanning"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Activate bank promotional offer",
+      "detail": "Opt-in to targeted debit card promotional offers in your banking app (e.g., Westpac spend bonuses).",
+      "est_saving": "$50 cash bonus",
+      "technique": "signup_bonus"
+    },
+    {
+      "order": 2,
+      "action": "Execute micro-transactions safely",
+      "detail": "Perform the required number of transactions above the minimum spend limit (e.g., 30 transactions over $3) by purchasing small digital items or splitting payments on platforms like Amazon or Afterpay/Zip.",
+      "est_saving": "Meets promotion requirements with zero wasted spend",
+      "technique": "receipt_scanning"
+    }
+  ],
+  "total_est_saving": "$50 direct cash credit",
+  "difficulty": "Easy",
+  "risks": [
+    "Ensure purchases comply with terms and conditions (e.g., avoid excluded merchant categories if specified)"
+  ],
+  "prerequisites": [
+    "Eligible bank account and debit card with an active targeted offer"
+  ],
+  "sources": [
+    "https://www.ozbargain.com.au/node/987026"
+  ],
+  "valid_until": null,
+  "confidence": 0.9,
+  "generated_at": "2026-12-16T22:50:40.598997Z"
+}

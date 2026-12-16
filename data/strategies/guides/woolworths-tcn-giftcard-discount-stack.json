@@ -1,0 +1,42 @@
+{
+  "id": "woolworths-tcn-giftcard-discount-stack",
+  "goal": "Buy discounted Third Party Network (TCN) and supermarket gift cards at major retailers",
+  "category": "Groceries & everyday",
+  "region": "AU",
+  "summary": "Save up to 10–15% on everyday retail, dining, and electronics spend by purchasing discounted TCN, 'Him', 'Her', or 'Shop' eGift cards during supermarket sales.",
+  "techniques": [
+    "discounted_giftcard",
+    "loyalty_program"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Monitor gift card promotional catalogues",
+      "detail": "Watch Coles and Woolworths weekly catalogues for 10% to 15% off gift card promotions on TCN or Ultimate card ranges.",
+      "est_saving": "10–15% upfront discount",
+      "technique": "sale_timing"
+    },
+    {
+      "order": 2,
+      "action": "Redeem for target retailers",
+      "detail": "Swap your purchased TCN cards (such as TCN Him, Her, or Shop) for partner merchant gift cards including JB Hi-Fi, Apple, IKEA, or Uber.",
+      "est_saving": "Locks in discount for pre-planned purchases",
+      "technique": "discounted_giftcard"
+    }
+  ],
+  "total_est_saving": "10–15% discount across major Australian brands",
+  "difficulty": "Easy",
+  "risks": [
+    "Watch out for retail tampering or scanning security blocks; buy digital eGift variants where possible to mitigate card draining scams"
+  ],
+  "prerequisites": [
+    "Active Everyday Rewards or Flybuys membership"
+  ],
+  "sources": [
+    "https://www.ozbargain.com.au/node/980465",
+    "https://www.ozbargain.com.au/node/981018"
+  ],
+  "valid_until": null,
+  "confidence": 0.9,
+  "generated_at": "2026-12-16T22:50:40.598997Z"
+}

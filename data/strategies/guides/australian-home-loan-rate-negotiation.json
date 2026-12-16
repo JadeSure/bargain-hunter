@@ -1,0 +1,50 @@
+{
+  "id": "australian-home-loan-rate-negotiation",
+  "goal": "Negotiate a lower variable home loan interest rate with your current Australian bank",
+  "category": "Banking & savings",
+  "region": "AU",
+  "summary": "Use RBA rate hike cycles to your advantage by contacting your lender's retention or discharge team to negotiate sharper market rates.",
+  "techniques": [
+    "bill_switching",
+    "membership",
+    "other"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Review current market rates",
+      "detail": "Compare your current variable rate against sharper market rates (e.g., benchmark variables around 6.10% plus recent adjustments).",
+      "est_saving": "Varies by loan size (hundreds to thousands annually)",
+      "technique": "bill_switching"
+    },
+    {
+      "order": 2,
+      "action": "Call customer service and request a rate review",
+      "detail": "Ask for a rate review citing competitor rates, especially during or immediately after RBA rate hike cycles when margins expand.",
+      "est_saving": "Significant ongoing interest reduction",
+      "technique": "other"
+    },
+    {
+      "order": 3,
+      "action": "Escalate to the Discharge or Retention team",
+      "detail": "If frontline customer service says no, request a transfer to the Discharge/Retention team or submit a discharge form to unlock real discounts.",
+      "est_saving": "Max available retention discount",
+      "technique": "other"
+    }
+  ],
+  "total_est_saving": "Hundreds to thousands of dollars annually in reduced interest payments",
+  "difficulty": "Easy",
+  "risks": [
+    "Bank may call your bluff and require actual refinancing to another institution"
+  ],
+  "prerequisites": [
+    "Existing variable home loan",
+    "Good repayment history"
+  ],
+  "sources": [
+    "https://www.reddit.com/r/AusFinance/comments/1xndfnv/friendly_reminder_rate_hikes_are_when_banks_are/"
+  ],
+  "valid_until": null,
+  "confidence": 0.9,
+  "generated_at": "2026-12-16T22:50:40.598997Z"
+}

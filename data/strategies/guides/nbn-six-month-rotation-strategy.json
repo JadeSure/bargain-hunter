@@ -1,0 +1,44 @@
+{
+  "id": "nbn-six-month-rotation-strategy",
+  "goal": "Continuously secure discounted high-speed NBN internet plans through provider rotation",
+  "category": "Subscriptions & software",
+  "region": "AU",
+  "summary": "Rotate your NBN internet connection every 6 months to leverage introductory half-price or heavily discounted promotional periods offered by competing ISPs.",
+  "techniques": [
+    "bill_switching",
+    "sale_timing"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Track introductory ISP offers",
+      "detail": "Monitor bargain forums for 6-month promotional NBN offers (e.g., 50% off or fixed low rates for 500/50 or 1000/100 tiers).",
+      "est_saving": "$20–$40 saved per month",
+      "technique": "sale_timing"
+    },
+    {
+      "order": 2,
+      "action": "Schedule timely provider churns",
+      "detail": "Initiate a switch to a new provider just before your current promotional period expires to avoid price jumps to standard rates.",
+      "est_saving": "Maintains lowest available market rate indefinitely",
+      "technique": "bill_switching"
+    }
+  ],
+  "total_est_saving": "$240–$480 saved annually on internet bills",
+  "difficulty": "Medium",
+  "risks": [
+    "Brief internet downtime during provider transition if not coordinated carefully",
+    "Avoid locked-in router hardware contracts"
+  ],
+  "prerequisites": [
+    "NBN connection at your residential address",
+    "No lock-in current contract"
+  ],
+  "sources": [
+    "https://www.ozbargain.com.au/node/981368",
+    "https://www.ozbargain.com.au/node/981364"
+  ],
+  "valid_until": null,
+  "confidence": 0.85,
+  "generated_at": "2026-12-16T22:50:40.598997Z"
+}

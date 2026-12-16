@@ -1,0 +1,42 @@
+{
+  "id": "maximize-super-first-home-super-saver",
+  "goal": "Save on tax using the First Home Super Saver (FHSS) scheme in Australia",
+  "category": "Banking & savings",
+  "region": "AU",
+  "summary": "Voluntarily contribute to your superannuation using salary sacrifice or a section 293/intent notice to access concessional 15% tax treatment for home deposits.",
+  "techniques": [
+    "other"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Make voluntary contributions",
+      "detail": "Contribute pre-tax via salary sacrifice or make post-tax personal contributions.",
+      "est_saving": "Marginal tax rate difference",
+      "technique": "other"
+    },
+    {
+      "order": 2,
+      "action": "Submit a Notice of Intent to Claim a Deduction",
+      "detail": "If making personal contributions, submit a valid Section 293 Notice of Intent to your super fund to ensure contributions are taxed at the concessional 15% rate instead of standard marginal rates.",
+      "est_saving": "Up to 32%+ tax savings depending on income bracket",
+      "technique": "other"
+    }
+  ],
+  "total_est_saving": "Thousands of dollars in tax savings compared to saving in a normal bank account",
+  "difficulty": "Medium",
+  "risks": [
+    "Strict caps apply (e.g., $15,000 per financial year up to $50,000 total)",
+    "Funds can only be withdrawn for the purchase of a first home"
+  ],
+  "prerequisites": [
+    "Eligible first home buyer in Australia",
+    "Super fund that accepts voluntary contributions"
+  ],
+  "sources": [
+    "https://www.reddit.com/r/AusFinance/comments/1xfo8rb/why_do_first_home_super_saver_fhss_if_it_gets/"
+  ],
+  "valid_until": null,
+  "confidence": 0.85,
+  "generated_at": "2026-12-16T22:50:40.598997Z"
+}
