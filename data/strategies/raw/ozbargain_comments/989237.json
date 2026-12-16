@@ -1,0 +1,17 @@
+{
+  "source": "ozbargain_comments",
+  "post_id": "989237",
+  "url": "https://www.ozbargain.com.au/node/989237",
+  "title": "Microsoft Surface Laptop 13.8\" (8th Gen) X2 Elite 16GB RAM 512GB Storage $1,948 @ Harvey Norman",
+  "author": null,
+  "body": "Deal: Microsoft Surface Laptop 13.8\" (8th Gen) X2 Elite 16GB RAM 512GB Storage $1,948 @ Harvey Norman\n\n[Pikaloo] I have the HP x2 elite. Battery life is great. Windows 11 and ARM still has some work to do, i get frequent crashes, and issues where if I use too much ram or CPU the screen flickers. Not sure if that's an HP thing and I have a defective unit or it's the x2 elite.\n[zoRILLA] From personal experience, I find that using a microsoft OS on microsoft hardware is great. I frequently unplug and use 90%+ RAM on the go, including light Local AI (Gemma E4B for anyone wondering), with chrome and office tabs open. In the past two months I've owned it, I haven't had any crashes at all. Most of the apps I use are native on ARM, perhaps your issue stems from Prism emulation from apps that don't natively support ARM.\n[eug] My Surface Laptop 7 with X Elite is a rock solid performer. Great battery life and definitely doesn't crash or have flickering issues.\nIt's such a breath of fresh air after my previous string of Intel laptops, the most recent being the HP Elite Dragonfly G3 with Intel i7-1265U. It was a solid performer but the Intel chip is a huge power hog along with the typical battery drain issues when the laptop is asleep which x86 is (in)famous for, probably thanks to Windows Modern Standby. No such issues on ARM though.\nIntel is meant to have woken up and improved their efficiency, but I'm still not sure if they've reliably fixed Modern Standby on x86.\n[Rimas] I easily get 8 plus hours of business use our of my ThinkPad E with Ryzen 7 250 and lasts forever in standby. It's Intel that needs to fix their chips.\n[Oh Boy] I have a Dell XPS; I have no issues with the ones you mentioned.\n[zoRILLA] I actually find it to be perfectly workable. After all, it is a direct macbook rival and mac has 16gb base as well. Sitting on desktop, windowsOS uses about ~4GB ram.\n[eug] It really depends on what you do. 16GB is absolutely enough for many people. Ultraportable laptops aren't workstations so the workloads aren't typically meant to be heavy.\nThose who need 32GB RAM will know it, those who don't know probably don't. My next laptop will definitely have 32GB RAM but I have no qualms recommending a 16GB laptop to many people - it really depends on how they use their laptop. There's no single blanket answer.\n[s1Lence] Especially for 2 grand, 16gb is what i expect at 1k or under (it's basically the bare minimum nowadays)\n[niknikniknik] Unless you use almost exclusively web based apps, for this price, skip.",
+  "board": "OzBargain Deals (comments)",
+  "created_at": null,
+  "fetched_at": "2026-12-16T22:48:42.909153Z",
+  "score": null,
+  "num_comments": 11,
+  "tags": [],
+  "relevance": 1,
+  "content_hash": "661ad79a22d2b036",
+  "key": "ozbargain_comments:989237"
+}
