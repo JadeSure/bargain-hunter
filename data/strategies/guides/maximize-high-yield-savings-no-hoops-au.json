@@ -1,0 +1,42 @@
+{
+  "id": "maximize-high-yield-savings-no-hoops-au",
+  "goal": "Maximise high-yield savings interest with zero-hoop or low-barrier accounts in Australia",
+  "category": "Banking & savings",
+  "region": "AU",
+  "summary": "Switch savings to payment-hub style High-Yield Savings Accounts (HISA) or introductory 4-month promo accounts that require minimal or zero monthly growth hoops, earning up to 5.50%–6.55% p.a.",
+  "techniques": [
+    "bank_switch",
+    "signup_bonus"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Identify low-hoop ongoing or promotional HISA accounts",
+      "detail": "Look for accounts like Macquarie Save (up to 5.50% ongoing with no monthly deposit or growth hoops) or 4-month intro rate accounts like Rabobank HISA (up to 6.55%), ING Booster (6.50%), or Ubank Save (6.50%).",
+      "est_saving": "Up to 6.55% p.a.",
+      "technique": "bank_switch"
+    },
+    {
+      "order": 2,
+      "action": "Review transfer limits and fine print conditions",
+      "detail": "Check bank terms and conditions regarding deposit requirements, monthly growth rules (e.g., growing balance by $1 or $100), and transfer limits (OSKO/NPP limits).",
+      "est_saving": "Avoid missed interest penalties",
+      "technique": "bank_switch"
+    }
+  ],
+  "total_est_saving": "Up to 6.55% p.a. interest return without complex monthly transactional hoops",
+  "difficulty": "Easy",
+  "risks": [
+    "Introductory promo rates expire after 4 months and revert to ongoing baseline rates",
+    "Banks frequently update rates and terms; always verify current Product Disclosure Statements (PDS)"
+  ],
+  "prerequisites": [
+    "Valid Australian bank account and ID for digital onboarding"
+  ],
+  "sources": [
+    "https://www.ozbargain.com.au/node/916378"
+  ],
+  "valid_until": null,
+  "confidence": 0.9,
+  "generated_at": "2026-12-17T19:59:11.561720Z"
+}
