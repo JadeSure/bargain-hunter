@@ -1,0 +1,42 @@
+{
+  "id": "econnex-energy-switching-gift-cards",
+  "goal": "Earn high-value eGift cards by switching energy providers via Econnex",
+  "category": "Subscriptions & software",
+  "region": "AU",
+  "summary": "Switch household electricity and gas providers via Econnex (partnered with TopCashback or ShopBack) and stay connected for the mandatory 30–45 days to claim hundreds in eGift cards.",
+  "techniques": [
+    "bill_switching",
+    "signup_bonus"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Compare and switch via Econnex cashback portals",
+      "detail": "Select an energy provider offering high-value eGift card incentives (e.g., $225 electricity, $150 gas) through comparison platforms.",
+      "est_saving": "$375+ in eGift cards",
+      "technique": "bill_switching"
+    },
+    {
+      "order": 2,
+      "action": "Maintain active supply for the required period",
+      "detail": "Stay connected with the new provider for at least 30 to 45 days (or until the first bill cycles) before attempting another switch.",
+      "est_saving": "Fulfils eligibility terms for reward payout",
+      "technique": "signup_bonus"
+    }
+  ],
+  "total_est_saving": "$300–$400 per utility switch",
+  "difficulty": "Medium",
+  "risks": [
+    "New provider supply charges and variable rates might be higher than baseline",
+    "Switching too early before the mandatory window voids the gift card"
+  ],
+  "prerequisites": [
+    "Active utility account in your name"
+  ],
+  "sources": [
+    "https://www.ozbargain.com.au/node/982065"
+  ],
+  "valid_until": null,
+  "confidence": 0.85,
+  "generated_at": "2026-12-18T20:03:28.964409Z"
+}

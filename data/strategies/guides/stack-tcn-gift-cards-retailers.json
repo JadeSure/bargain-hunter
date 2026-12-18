@@ -1,0 +1,42 @@
+{
+  "id": "stack-tcn-gift-cards-retailers",
+  "goal": "Stack discounted Third Party Network (TCN) gift cards at major supermarkets",
+  "category": "Groceries & everyday",
+  "region": "AU",
+  "summary": "Buy discounted TCN 'Him', 'Her', or 'Shop' eGift cards during 10–15% off promotions at Coles, Woolworths, or Everyday Gifting to spend at flexible retail partners like JB Hi-Fi.",
+  "techniques": [
+    "discounted_giftcard",
+    "sale_timing"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Purchase discounted TCN gift cards during sales",
+      "detail": "Buy TCN cards at 10% to 15% off when offered via Coles, Woolworths, or online portals (respecting daily purchase limits).",
+      "est_saving": "10–15% upfront",
+      "technique": "discounted_giftcard"
+    },
+    {
+      "order": 2,
+      "action": "Redeem at participating partner stores",
+      "detail": "Use the TCN card (such as 'Him' or flexible swap cards) directly at eligible retailers like JB Hi-Fi for big-ticket tech and appliance purchases.",
+      "est_saving": "Full face value redemption",
+      "technique": "discounted_giftcard"
+    }
+  ],
+  "total_est_saving": "10–15% discount sitewide",
+  "difficulty": "Easy",
+  "risks": [
+    "Gift card security risks (scams/drained cards if purchased tampered)",
+    "Strict limits on daily purchase quantities"
+  ],
+  "prerequisites": [
+    "Supermarket rewards membership (Everyday Rewards / Flybuys)"
+  ],
+  "sources": [
+    "https://www.ozbargain.com.au/node/980465"
+  ],
+  "valid_until": null,
+  "confidence": 0.9,
+  "generated_at": "2026-12-18T20:03:28.964409Z"
+}

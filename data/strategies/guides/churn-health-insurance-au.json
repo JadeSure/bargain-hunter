@@ -1,0 +1,43 @@
+{
+  "id": "churn-health-insurance-au",
+  "goal": "Reduce Australian health insurance costs through switching promotions",
+  "category": "Memberships & deals",
+  "region": "AU",
+  "summary": "Switch health insurance providers regularly to capture lucrative signup bonuses (e.g. gift cards, points) and free days, effectively slashing annual premiums by hundreds of dollars.",
+  "techniques": [
+    "membership",
+    "signup_bonus",
+    "sale_timing"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Audit current long-term health fund costs",
+      "detail": "Calculate how much you are paying on auto-renew with a single provider over decades versus promotional switching.",
+      "est_saving": "Hundreds to thousands in premiums",
+      "technique": "membership"
+    },
+    {
+      "order": 2,
+      "action": "Switch to a provider offering major signup bonuses",
+      "detail": "Jump to insurers like Bupa or Medibank when they offer high-value bonuses (e.g. $700 Everyday Rewards points or thousands of Live Better points).",
+      "est_saving": "Significant net discount on cover",
+      "technique": "signup_bonus"
+    }
+  ],
+  "total_est_saving": "~$1,600 over 7 months",
+  "difficulty": "Medium",
+  "risks": [
+    "Must track policy periods and waiting periods carefully",
+    "Switching too frequently can occasionally impact extras waiting periods if not managed properly"
+  ],
+  "prerequisites": [
+    "Existing private health insurance policy or willingness to take one out"
+  ],
+  "sources": [
+    "https://www.ozbargain.com.au/node/951850"
+  ],
+  "valid_until": null,
+  "confidence": 0.8,
+  "generated_at": "2026-12-18T20:03:28.964409Z"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "up-bank-retailer-cashback-stacking",
+  "goal": "Stack Up Bank card activations with retailer sales and gift cards",
+  "category": "Banking & savings",
+  "region": "AU",
+  "summary": "Activate targeted Up Bank cashback promotions (e.g., $15 off $50 at JB Hi-Fi) and stack them with discounted gift cards or split payments to achieve massive percentage savings.",
+  "techniques": [
+    "cashback",
+    "discounted_giftcard"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Activate targeted Up Bank cashback offers",
+      "detail": "Check the Up Bank app for targeted merchant cashbacks (e.g. JB Hi-Fi or Woolworths) and tap activate.",
+      "est_saving": "$15 off $50 spend",
+      "technique": "cashback"
+    },
+    {
+      "order": 2,
+      "action": "Split payments or stack with gift cards",
+      "detail": "Use gift cards purchased from alternative accounts or split payments across multiple accounts to trigger multiple cashback bonuses.",
+      "est_saving": "Up to 50%+ effective discount on small transactions",
+      "technique": "discounted_giftcard"
+    }
+  ],
+  "total_est_saving": "30%–50% on threshold spends",
+  "difficulty": "Easy",
+  "risks": [
+    "Offers are strictly targeted and time-sensitive",
+    "Must ensure minimum spend requirements are precisely met post-discount"
+  ],
+  "prerequisites": [
+    "Up Bank account"
+  ],
+  "sources": [
+    "https://www.ozbargain.com.au/node/988851"
+  ],
+  "valid_until": null,
+  "confidence": 0.85,
+  "generated_at": "2026-12-18T20:03:28.964409Z"
+}

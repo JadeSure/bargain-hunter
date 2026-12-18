@@ -1,0 +1,42 @@
+{
+  "id": "officeworks-price-beat-gift-card-stacking",
+  "goal": "Maximise savings by combining Officeworks Price Beat with discounted gift cards",
+  "category": "Memberships & deals",
+  "region": "AU",
+  "summary": "Find lower prices from eligible competitors (including membership stores like Costco), have Officeworks beat them by 5%, and pay using discounted supermarket or TCN gift cards.",
+  "techniques": [
+    "price_match",
+    "discounted_giftcard"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Secure an eligible competitor price",
+      "detail": "Locate an in-stock, identical item at a competitor (including Costco or online retailers accepted by Officeworks policy).",
+      "est_saving": "Competitor baseline discount",
+      "technique": "price_match"
+    },
+    {
+      "order": 2,
+      "action": "Apply Price Beat and pay with discounted gift cards",
+      "detail": "Request the 5% Price Beat guarantee at Officeworks, then complete the transaction using gift cards bought at a 5–10% discount from Coles, Woolworths, or Aldi.",
+      "est_saving": "Extra 5% beat + 5–10% gift card saving",
+      "technique": "discounted_giftcard"
+    }
+  ],
+  "total_est_saving": "10–15% combined discount",
+  "difficulty": "Medium",
+  "risks": [
+    "Individual store managers may occasionally reject specific competitor matches or codeword deals",
+    "Stock availability must align across stores"
+  ],
+  "prerequisites": [
+    "Pre-purchased discounted gift cards"
+  ],
+  "sources": [
+    "https://www.ozbargain.com.au/node/982134"
+  ],
+  "valid_until": null,
+  "confidence": 0.9,
+  "generated_at": "2026-12-18T20:03:28.964409Z"
+}

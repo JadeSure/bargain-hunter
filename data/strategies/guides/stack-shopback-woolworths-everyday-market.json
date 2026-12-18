@@ -1,0 +1,42 @@
+{
+  "id": "stack-shopback-woolworths-everyday-market",
+  "goal": "Maximise cashback on Everyday Market from Woolworths via ShopBack",
+  "category": "Groceries & everyday",
+  "region": "AU",
+  "summary": "Stack high-percentage ShopBack cashback offers (up to 30%) on Everyday Market orders over $300 to secure deep discounts on appliances, tech, and homewares.",
+  "techniques": [
+    "cashback",
+    "coupon"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Target high-value items within the cashback spend bracket",
+      "detail": "Find items priced between $300 and $1,000 (e.g. coffee machines or robot vacuums) sold via Everyday Market to hit optimal cashback tiers.",
+      "est_saving": "Up to 30% back",
+      "technique": "cashback"
+    },
+    {
+      "order": 2,
+      "action": "Activate ShopBack and document tracking",
+      "detail": "Click through ShopBack, ensure no unauthorized coupon codes invalidate the tracking, and take screenshots as evidence.",
+      "est_saving": "Guaranteed tracking security",
+      "technique": "cashback"
+    }
+  ],
+  "total_est_saving": "30% cashback on eligible spend",
+  "difficulty": "Medium",
+  "risks": [
+    "Using unapproved coupon codes can invalidate cashback",
+    "Cashback tracking can occasionally fail or take months to clear"
+  ],
+  "prerequisites": [
+    "Active ShopBack account"
+  ],
+  "sources": [
+    "https://www.ozbargain.com.au/node/986469"
+  ],
+  "valid_until": null,
+  "confidence": 0.85,
+  "generated_at": "2026-12-18T20:03:28.964409Z"
+}

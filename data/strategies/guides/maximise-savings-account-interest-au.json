@@ -1,0 +1,42 @@
+{
+  "id": "maximise-savings-account-interest-au",
+  "goal": "Maximise high-interest savings account (HISA) returns in Australia",
+  "category": "Banking & savings",
+  "region": "AU",
+  "summary": "Compare current promotional and ongoing HISA rates across Australian banks to find accounts requiring minimal hoops or high promo rates, avoiding hidden traps.",
+  "techniques": [
+    "bank_switch",
+    "bill_switching"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Review current HISA tables and terms",
+      "detail": "Check ongoing vs 4-month promotional rates, maximum balance limits, and withdrawal or deposit hoops (e.g. Macquarie vs MyState vs Rabobank).",
+      "est_saving": "Up to 1–2% higher interest rate",
+      "technique": "bank_switch"
+    },
+    {
+      "order": 2,
+      "action": "Open a zero-hoop or high promo account",
+      "detail": "Utilise accounts with no growth/withdrawal requirements like Macquarie Save or MyState Hello, or chase 4-month promo rates where applicable.",
+      "est_saving": "Max ongoing yield",
+      "technique": "bank_switch"
+    }
+  ],
+  "total_est_saving": "1–2% additional annual yield",
+  "difficulty": "Easy",
+  "risks": [
+    "Promotional rates drop after 4 months requiring another switch",
+    "Strict fine print on deposit/growth hoops for certain banks"
+  ],
+  "prerequisites": [
+    "Eligible Australian savings capital"
+  ],
+  "sources": [
+    "https://www.ozbargain.com.au/node/916378"
+  ],
+  "valid_until": null,
+  "confidence": 0.85,
+  "generated_at": "2026-12-18T20:03:28.964409Z"
+}

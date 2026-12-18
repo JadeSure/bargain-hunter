@@ -1,0 +1,43 @@
+{
+  "id": "samsung-epp-voucher-stacking",
+  "goal": "Maximise discounts on Samsung products using EPP and stackable vouchers",
+  "category": "Electronics",
+  "region": "AU",
+  "summary": "Combine Samsung Education / EPP pricing with sign-up glitches, birthday vouchers, loyalty codes, and trade-in bonuses to cut flagship tech prices by up to 50% or more.",
+  "techniques": [
+    "education_store",
+    "coupon",
+    "trade_in"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Access Samsung Education or EPP portal",
+      "detail": "Log into the Samsung Education or corporate portal to unlock baseline wholesale pricing.",
+      "est_saving": "10–20% base discount",
+      "technique": "education_store"
+    },
+    {
+      "order": 2,
+      "action": "Stack promotional vouchers and trade-in credits",
+      "detail": "Apply birthday vouchers, live chat/WhatsApp promo codes, eco-vouchers, first-purchase glitches, and recycle any old broken TV or phone for trade-in bonuses.",
+      "est_saving": "Additional $100–$500 off",
+      "technique": "coupon"
+    }
+  ],
+  "total_est_saving": "Up to 50% off retail pricing",
+  "difficulty": "Medium",
+  "risks": [
+    "Samsung frequently patches checkout code stacking glitches",
+    "Trade-in devices must be submitted as required"
+  ],
+  "prerequisites": [
+    "Access to Samsung Education or EPP platform"
+  ],
+  "sources": [
+    "https://www.ozbargain.com.au/node/980884"
+  ],
+  "valid_until": null,
+  "confidence": 0.8,
+  "generated_at": "2026-12-18T20:03:28.964409Z"
+}
