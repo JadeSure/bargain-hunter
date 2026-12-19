@@ -1,0 +1,52 @@
+{
+  "id": "buy-macbook-au-cheap",
+  "goal": "Buy a MacBook cheaply in Australia",
+  "category": "Electronics",
+  "region": "AU",
+  "summary": "Combine Apple Education store pricing or retail discounts with discounted gift cards (or price-beating) and upsized cashback platforms to save substantially.",
+  "techniques": [
+    "education_store",
+    "discounted_giftcard",
+    "cashback",
+    "price_match"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Check Apple Education Store or Retail Sales",
+      "detail": "Utilise Apple Education pricing if eligible, or look for promotional pricing at major retailers like Costco, Mwave, or Harvey Norman.",
+      "est_saving": "~9-10%",
+      "technique": "education_store"
+    },
+    {
+      "order": 2,
+      "action": "Apply Retail Price Beats",
+      "detail": "Take competitor pricing to Officeworks or The Good Guys to secure a price beat guarantee (where applicable).",
+      "est_saving": "~5%",
+      "technique": "price_match"
+    },
+    {
+      "order": 3,
+      "action": "Fund Purchases with Discounted Gift Cards or Cashback",
+      "detail": "Stack purchases with discounted gift cards from programs like Coles/Woolworths or activate upsized ShopBack/TopCashback portals.",
+      "est_saving": "~5-30%",
+      "technique": "discounted_giftcard"
+    }
+  ],
+  "total_est_saving": "~15-30%",
+  "difficulty": "Medium",
+  "risks": [
+    "Retailers may restrict price beating against membership stores or specific promotional codes",
+    "Gift card sources must be verified and secure"
+  ],
+  "prerequisites": [
+    "Eligible status for education pricing (if using Apple Education store)"
+  ],
+  "sources": [
+    "https://www.ozbargain.com.au/node/980655",
+    "https://www.ozbargain.com.au/node/979848"
+  ],
+  "valid_until": null,
+  "confidence": 0.9,
+  "generated_at": "2026-12-19T19:20:08.907932Z"
+}
