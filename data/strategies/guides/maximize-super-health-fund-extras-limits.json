@@ -1,0 +1,49 @@
+{
+  "id": "maximize-super-health-fund-extras-limits",
+  "goal": "Maximise health fund extras limits and claim for non-traditional expenses",
+  "category": "Subscriptions & software",
+  "region": "AU",
+  "summary": "Time your claims around the 1 January reset to double-dip limits, and claim eligible lifestyle extras like sunscreen, gym memberships, and swimming lessons.",
+  "techniques": [
+    "membership",
+    "sale_timing"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Time optical purchases around January 1",
+      "detail": "Buy prescription glasses in late December and prescription sunnies in early January to use two years of optical limits within weeks.",
+      "est_saving": "1 full year of extras allowance",
+      "technique": "sale_timing"
+    },
+    {
+      "order": 2,
+      "action": "Claim non-traditional health expenses with a GP form",
+      "detail": "Ask your GP to sign a health management form for conditions like injuries, arthritis, or asthma to claim gym memberships, weight management programs, or children's swimming lessons.",
+      "est_saving": "Varies by fund and policy",
+      "technique": "membership"
+    },
+    {
+      "order": 3,
+      "action": "Claim sun protection products",
+      "detail": "Check if your fund (such as ahm, Frank, or Westfund) covers Cancer Council sunscreen, hats, rashies, and sunglasses under your extras limits.",
+      "est_saving": "Varies by policy",
+      "technique": "membership"
+    }
+  ],
+  "total_est_saving": "Hundreds of dollars in otherwise unclaimed health fund benefits",
+  "difficulty": "Easy",
+  "risks": [
+    "Requires specific health fund policies that support these fringe claims",
+    "Requires a GP sign-off for lifestyle and fitness claims"
+  ],
+  "prerequisites": [
+    "Private health insurance policy with extras cover"
+  ],
+  "sources": [
+    "https://www.reddit.com/r/AusFinance/comments/1xfja8k/most_health_funds_reset_extras_limits_on_1/"
+  ],
+  "valid_until": null,
+  "confidence": 0.9,
+  "generated_at": "2026-12-20T19:34:12.405641Z"
+}
