@@ -1,0 +1,42 @@
+{
+  "id": "maximise-hisa-bonus-rates-no-hoops",
+  "goal": "Maximise savings account interest in Australia with minimal transaction hoops",
+  "category": "Banking & savings",
+  "region": "AU",
+  "summary": "Select high-yield savings accounts that require zero growth or withdrawal restrictions to earn up to 5.50% p.a. ongoing or take advantage of 4-month promotional rates up to 6.55% p.a.",
+  "techniques": [
+    "bank_switch",
+    "other"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Select a no-hoops ongoing saver account",
+      "detail": "Choose accounts like Macquarie Save (up to 5.50% p.a. up to $250K/$2M) or MyState Hello (5.50% p.a. ongoing up to $500K) which require no monthly balance growth or complex transaction hoops.",
+      "est_saving": "Up to 5.50% p.a. ongoing interest",
+      "technique": "bank_switch"
+    },
+    {
+      "order": 2,
+      "action": "Utilise 4-month promotional rate accounts",
+      "detail": "For higher temporary rates, consider Rabobank HISA (^6.55%), ING Booster (^6.50%), or Ubank Save (^6.50%) during their new customer promo periods.",
+      "est_saving": "Up to 6.55% p.a. for 4 months",
+      "technique": "bank_switch"
+    }
+  ],
+  "total_est_saving": "Up to 5.50%–6.55% p.a. interest return",
+  "difficulty": "Low",
+  "risks": [
+    "Promotional rates drop significantly after the initial 4-month period",
+    "Some promotional accounts require minimum monthly deposits or balance growth"
+  ],
+  "prerequisites": [
+    "Eligible Australian residency and identification for account opening"
+  ],
+  "sources": [
+    "https://www.ozbargain.com.au/node/916378"
+  ],
+  "valid_until": "2027-06-30T00:00:00",
+  "confidence": 0.9,
+  "generated_at": "2026-12-22T21:05:42.789278Z"
+}
