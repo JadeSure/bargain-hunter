@@ -1,0 +1,42 @@
+{
+  "id": "maximize-super-extras-limits",
+  "goal": "Maximise health insurance extras before annual reset on 1 January",
+  "category": "Subscriptions & software",
+  "region": "AU",
+  "summary": "Exploit the 1 January reset on health insurance extras limits by strategically timing purchases like optical gear, gym memberships, and swimming lessons across December and January to claim two years of allowances.",
+  "techniques": [
+    "membership",
+    "sale_timing"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Review health fund extras policy fine print",
+      "detail": "Check which fund you are with (e.g., Bupa, Medibank, HCF, and nib reset on 1 January) and verify if they cover items like Cancer Council sunscreen, gym memberships, or kids' swimming lessons with a GP health management form.",
+      "est_saving": "Varies by extras limits",
+      "technique": "membership"
+    },
+    {
+      "order": 2,
+      "action": "Time optical purchases around the reset window",
+      "detail": "Buy regular prescription glasses in late December and prescription sunglasses in early January to effectively use two years of optical limits within a few weeks.",
+      "est_saving": "Full annual optical limit equivalent",
+      "technique": "sale_timing"
+    }
+  ],
+  "total_est_saving": "Value of a full year's unclaimed extras limits",
+  "difficulty": "Easy",
+  "risks": [
+    "Requires active health insurance extras policy",
+    "Some benefits require specific GP sign-off forms (e.g. for gym or swimming lessons)"
+  ],
+  "prerequisites": [
+    "Australian private health insurance with extras cover"
+  ],
+  "sources": [
+    "https://www.reddit.com/r/AusFinance/comments/1xfja8k/most_health_funds_reset_extras_limits_on_1/"
+  ],
+  "valid_until": null,
+  "confidence": 0.85,
+  "generated_at": "2026-12-23T20:57:21.433647Z"
+}
