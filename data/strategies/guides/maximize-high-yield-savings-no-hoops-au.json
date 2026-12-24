@@ -1,0 +1,42 @@
+{
+  "id": "maximize-high-yield-savings-no-hoops-au",
+  "goal": "Maximise savings account interest without restrictive monthly deposit or growth conditions in Australia",
+  "category": "Banking & savings",
+  "region": "AU",
+  "summary": "Choose ongoing high-yield savings accounts that pay top rates without requiring monthly balance growth or transaction hoops, such as Macquarie Save or MyState Hello.",
+  "techniques": [
+    "bank_switch",
+    "other"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Review payment hub HISA options with no growth hoops",
+      "detail": "Select accounts offering strong ongoing rates without conditional monthly deposit or balance growth rules, like Macquarie Save or MyState Hello.",
+      "est_saving": "Up to 5.50% p.a. ongoing",
+      "technique": "bank_switch"
+    },
+    {
+      "order": 2,
+      "action": "Verify account terms, transfer limits, and access mechanics",
+      "detail": "Check underlying limits for OSKO, NPP, linked transaction account withdrawals, and identity verification requirements before transferring funds.",
+      "est_saving": "Maximized interest earnings with zero penalty risk",
+      "technique": "other"
+    }
+  ],
+  "total_est_saving": "Up to 5.50% p.a. ongoing interest with zero deposit hoops",
+  "difficulty": "Easy",
+  "risks": [
+    "Bank interest rates change frequently; always verify current Product Disclosure Statements (PDS) and terms before switching."
+  ],
+  "prerequisites": [
+    "Valid Australian identification",
+    "Existing funds to deposit into a savings account"
+  ],
+  "sources": [
+    "https://www.ozbargain.com.au/node/916378"
+  ],
+  "valid_until": null,
+  "confidence": 0.9,
+  "generated_at": "2026-12-24T20:54:30.569105Z"
+}
