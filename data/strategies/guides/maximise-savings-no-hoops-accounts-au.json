@@ -1,0 +1,42 @@
+{
+  "id": "maximise-savings-no-hoops-accounts-au",
+  "goal": "Maximise savings account interest in Australia without meeting complex conditions",
+  "category": "Banking & savings",
+  "region": "AU",
+  "summary": "Utilise high-interest savings accounts with no ongoing monthly criteria or welcome rate promos to maximise returns without administrative friction.",
+  "techniques": [
+    "bank_switch",
+    "other"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Review available payment-hub or no-hoop savings accounts",
+      "detail": "Compare ongoing rate options such as Macquarie Save or MyState Hello which offer strong rates without mandatory deposit or withdrawal restrictions.",
+      "est_saving": "Up to 5.50% p.a.",
+      "technique": "bank_switch"
+    },
+    {
+      "order": 2,
+      "action": "Take advantage of introductory 4-month promotional rates",
+      "detail": "Consider providers like Rabobank HISA, ING Booster, or Ubank Save if chasing higher initial promotional rates (6.25%–6.55%), noting requirements to grow balances.",
+      "est_saving": "Up to 6.55% p.a. for 4 months",
+      "technique": "signup_bonus"
+    }
+  ],
+  "total_est_saving": "Up to 6.55% p.a.",
+  "difficulty": "Easy",
+  "risks": [
+    "Introductory rates drop to lower ongoing rates after 4 months",
+    "Always check specific fine print regarding transfer limits and account fees"
+  ],
+  "prerequisites": [
+    "Valid identification for opening a new bank account"
+  ],
+  "sources": [
+    "https://www.ozbargain.com.au/node/916378"
+  ],
+  "valid_until": null,
+  "confidence": 0.85,
+  "generated_at": "2026-12-25T20:51:24.277322Z"
+}
