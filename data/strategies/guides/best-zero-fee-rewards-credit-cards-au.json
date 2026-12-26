@@ -1,0 +1,51 @@
+{
+  "id": "best-zero-fee-rewards-credit-cards-au",
+  "goal": "Find the best $0 fee rewards or cashback credit card in Australia",
+  "category": "Credit cards & points",
+  "region": "AU",
+  "summary": "Avoid monthly and annual fees by switching from legacy fee-charging credit cards to modern $0 fee alternatives that still offer rewards points or cashback on everyday spending, provided you pay the balance in full monthly.",
+  "techniques": [
+    "credit_card_points",
+    "cashback",
+    "bill_switching"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Audit current credit card fees",
+      "detail": "Check if your existing bank (such as CommBank) has introduced monthly or annual fees on your card.",
+      "est_saving": "Varies ($50–$400+/year)",
+      "technique": "bill_switching"
+    },
+    {
+      "order": 2,
+      "action": "Research $0 fee rewards alternatives",
+      "detail": "Look for Australian credit cards featuring $0 annual and monthly fees that still offer everyday points or cashback earn rates without requiring excessive minimum spends.",
+      "est_saving": "Ongoing fee elimination",
+      "technique": "credit_card_points"
+    },
+    {
+      "order": 3,
+      "action": "Review gotchas and restrictions",
+      "detail": "Check terms for poor points conversion rates, strict earn caps, rewards expiration rules, or redemption difficulties before applying.",
+      "est_saving": "Protects against hidden value loss",
+      "technique": "other"
+    }
+  ],
+  "total_est_saving": "Saves $50–$400+ annually in avoided fees plus ongoing rewards value",
+  "difficulty": "Easy",
+  "risks": [
+    "Points earn rates on zero-fee cards may be lower than premium fee-paying cards",
+    "Watch out for caps and complex redemption rules"
+  ],
+  "prerequisites": [
+    "Stable income",
+    "Commitment to paying the statement balance in full every month to avoid interest"
+  ],
+  "sources": [
+    "https://www.ozbargain.com.au/node/974332"
+  ],
+  "valid_until": null,
+  "confidence": 0.9,
+  "generated_at": "2026-12-26T19:39:23.863106Z"
+}
