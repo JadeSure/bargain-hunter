@@ -1,0 +1,50 @@
+{
+  "id": "maximise-hisa-no-hoops-au",
+  "goal": "Maximise high-interest savings account returns with minimal conditions in Australia",
+  "category": "Banking & savings",
+  "region": "AU",
+  "summary": "Utilise high-interest savings accounts with no growth or minimum withdrawal requirements, or leverage introductory promo rates to secure up to 6.55% p.a. interest.",
+  "techniques": [
+    "bank_switch",
+    "other"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Select a low-hoop ongoing savings account",
+      "detail": "Choose ongoing rate accounts requiring minimal conditions, such as Macquarie Save (offering up to 5.50%) or MyState Hello (offering up to 5.80% for new customers with a 4-month welcome rate).",
+      "est_saving": "5.30%–5.80% ongoing/promo",
+      "technique": "bank_switch"
+    },
+    {
+      "order": 2,
+      "action": "Leverage 4-month introductory promotional rates",
+      "detail": "Open promotional high-interest savings accounts offering higher rates (e.g., Rabobank HISA at 6.55%, ING Booster at 6.50%, or Ubank Save at 6.50%) for the initial 4-month introductory period.",
+      "est_saving": "6.25%–6.55% intro rate",
+      "technique": "bank_switch"
+    },
+    {
+      "order": 3,
+      "action": "Automate or manage account growth hoops",
+      "detail": "For accounts requiring monthly growth or deposits (like ING or Ubank), set up automated internal transfers to satisfy criteria without active management.",
+      "est_saving": "Maintains bonus interest eligibility",
+      "technique": "other"
+    }
+  ],
+  "total_est_saving": "Up to 6.55% p.a. interest return",
+  "difficulty": "Easy",
+  "risks": [
+    "Introductory rates expire after 4 months, requiring a strategy to switch or accept ongoing rates",
+    "Failing to meet monthly deposit or growth criteria forfeits bonus interest"
+  ],
+  "prerequisites": [
+    "Australian resident tax status",
+    "Eligible identification for opening online bank accounts"
+  ],
+  "sources": [
+    "https://www.ozbargain.com.au/node/916378"
+  ],
+  "valid_until": null,
+  "confidence": 0.85,
+  "generated_at": "2026-12-27T20:03:44.633950Z"
+}
