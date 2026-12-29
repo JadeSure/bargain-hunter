@@ -1,0 +1,49 @@
+{
+  "id": "negotiate-home-loan-rate-australia",
+  "goal": "Negotiate a better home loan interest rate in Australia",
+  "category": "Banking & savings",
+  "region": "AU",
+  "summary": "Take advantage of RBA rate hikes by contacting your bank's retention team, requesting a rate review, and leveraging competitive market rates to secure a discount.",
+  "techniques": [
+    "bill_switching",
+    "membership"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Monitor market rates and RBA announcements",
+      "detail": "When the RBA hikes interest rates, bank margins expand, creating an optimal window to negotiate since retention teams have more room to offer discounts.",
+      "est_saving": "Varies by loan size",
+      "technique": "bill_switching"
+    },
+    {
+      "order": 2,
+      "action": "Call customer service for a rate review",
+      "detail": "Contact your current lender and request a rate review against sharper market rates (e.g., around 6.10% variable or latest benchmark).",
+      "est_saving": "0.25% - 0.50% rate reduction",
+      "technique": "bill_switching"
+    },
+    {
+      "order": 3,
+      "action": "Escalate to the Discharge or Retention team",
+      "detail": "If customer service refuses, ask to be transferred directly to the Discharge/Retention team or submit a discharge form. This unlocks the deepest internal discounts.",
+      "est_saving": "Max available bank discount",
+      "technique": "bill_switching"
+    }
+  ],
+  "total_est_saving": "Hundreds to thousands of dollars per year depending on mortgage size",
+  "difficulty": "Easy",
+  "risks": [
+    "Bank may call your bluff and require you to actually initiate a discharge to another lender"
+  ],
+  "prerequisites": [
+    "Existing home loan with a major or mid-tier lender",
+    "Good repayment history"
+  ],
+  "sources": [
+    "https://www.reddit.com/r/AusFinance/comments/1xndfnv/friendly_reminder_rate_hikes_are_when_banks_are/"
+  ],
+  "valid_until": null,
+  "confidence": 0.9,
+  "generated_at": "2026-12-29T00:22:32.342853Z"
+}
