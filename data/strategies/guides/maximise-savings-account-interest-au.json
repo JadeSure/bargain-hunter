@@ -1,0 +1,43 @@
+{
+  "id": "maximise-savings-account-interest-au",
+  "goal": "Maximise high-interest savings account (HISA) yields in Australia without restrictive bonus hoops",
+  "category": "Banking & savings",
+  "region": "AU",
+  "summary": "Compare and choose ongoing high-yield savings accounts or short-term introductory promotion accounts with minimal withdrawal restrictions to maximize interest earnings.",
+  "techniques": [
+    "signup_bonus",
+    "bank_switch",
+    "other"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Review current no-hoops and introductory HISA rates",
+      "detail": "Compare ongoing rate options (e.g., Macquarie Save or MyState Hello) against 4-month promotional rates (e.g., Rabobank HISA, ING Booster, Ubank Save) using community-vetted comparison tracking data.",
+      "est_saving": "Up to 5.50%–6.55% p.a.",
+      "technique": "bank_switch"
+    },
+    {
+      "order": 2,
+      "action": "Check fine print for growth or withdrawal limitations",
+      "detail": "Ensure you meet account conditions such as monthly balance growth requirements or account-linking rules before transferring funds.",
+      "est_saving": "Avoids forfeited interest penalties",
+      "technique": "other"
+    }
+  ],
+  "total_est_saving": "Optimised interest rates up to 6.55% p.a.",
+  "difficulty": "Easy",
+  "risks": [
+    "Introductory rates expire after 4 months, requiring a strategy to switch or accept ongoing rates",
+    "Some high-rate accounts require monthly balance growth or linked transaction accounts"
+  ],
+  "prerequisites": [
+    "Australian resident ID for account opening"
+  ],
+  "sources": [
+    "https://www.ozbargain.com.au/node/916378"
+  ],
+  "valid_until": null,
+  "confidence": 0.85,
+  "generated_at": "2026-12-30T21:40:15.912334Z"
+}
