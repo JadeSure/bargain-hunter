@@ -1,0 +1,52 @@
+{
+  "id": "buy-macbook-au-cheap",
+  "goal": "Buy a MacBook cheaply in Australia",
+  "category": "Electronics",
+  "region": "AU",
+  "summary": "Combine education store pricing, discounted gift cards, cashback portals, and credit card price beats/rewards to save significantly on Apple MacBooks.",
+  "techniques": [
+    "education_store",
+    "discounted_giftcard",
+    "cashback",
+    "price_match"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Check Apple Education Store",
+      "detail": "Verify if you qualify for education pricing, which is typically 9–10% cheaper than standard RRP.",
+      "est_saving": "~9-10%",
+      "technique": "education_store"
+    },
+    {
+      "order": 2,
+      "action": "Purchase Discounted Gift Cards",
+      "detail": "Acquire retailer gift cards (like Ultimate or supermarket cards) at a discount through rewards programs (e.g., RACV, Supermarket specials) or specialized platforms.",
+      "est_saving": "~5-10%",
+      "technique": "discounted_giftcard"
+    },
+    {
+      "order": 3,
+      "action": "Stack with Price Beats and Cashback",
+      "detail": "Price match competitor pricing at major office supply stores or consumer electronics retailers, and click through cashback portals like Cashrewards or TopCashback.",
+      "est_saving": "~3-15%",
+      "technique": "price_match"
+    }
+  ],
+  "total_est_saving": "~15–25%",
+  "difficulty": "Medium",
+  "risks": [
+    "Gift card channels carry third-party counterparty risk",
+    "Education store purchases require valid student/teacher credentials"
+  ],
+  "prerequisites": [
+    "Valid student or educational staff ID (for Education Store)",
+    "Access to a cashback platform account"
+  ],
+  "sources": [
+    "https://www.ozbargain.com.au/node/989056"
+  ],
+  "valid_until": null,
+  "confidence": 0.85,
+  "generated_at": "2026-12-31T21:36:41.804414Z"
+}
