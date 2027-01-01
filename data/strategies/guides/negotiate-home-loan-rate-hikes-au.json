@@ -1,0 +1,42 @@
+{
+  "id": "negotiate-home-loan-rate-hikes-au",
+  "goal": "Negotiate a lower home loan interest rate with major Australian banks",
+  "category": "Banking & savings",
+  "region": "AU",
+  "summary": "Leverage RBA rate hike cycles to negotiate a sharper mortgage rate directly with retention teams or threaten discharge.",
+  "techniques": [
+    "bill_switching",
+    "membership"
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "action": "Review current market rates",
+      "detail": "Compare your current variable mortgage rate against sharper market competitors (~6.10% variable baseline).",
+      "est_saving": "0.25% - 0.75% p.a.",
+      "technique": "bill_switching"
+    },
+    {
+      "order": 2,
+      "action": "Call customer service for a rate review",
+      "detail": "Request a rate review citing better market offers. If denied, explicitly ask to be transferred to the Discharge or Retention team, or submit a discharge form.",
+      "est_saving": "Significant ongoing interest reduction",
+      "technique": "bill_switching"
+    }
+  ],
+  "total_est_saving": "Hundreds to thousands of dollars per year depending on loan size",
+  "difficulty": "Easy",
+  "risks": [
+    "Bank may call your bluff and initiate discharge if you submit a formal form without a backup lender lined up."
+  ],
+  "prerequisites": [
+    "Existing mortgage with variable rate",
+    "Good repayment history"
+  ],
+  "sources": [
+    "https://www.reddit.com/r/AusFinance/comments/1xndfnv/friendly_reminder_rate_hikes_are_when_banks_sre_most/"
+  ],
+  "valid_until": null,
+  "confidence": 0.85,
+  "generated_at": "2027-01-01T21:53:13.748506Z"
+}
